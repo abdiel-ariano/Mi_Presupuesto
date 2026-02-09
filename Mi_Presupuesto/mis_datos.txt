@@ -1,0 +1,1 @@
+[{"concepto": "comida", "monto": 5.0, "tipo": "ingreso"}]
